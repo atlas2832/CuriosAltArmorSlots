@@ -1,0 +1,14 @@
+{
+  "required": false,
+  "minVersion": "0.8",
+  "package": "io.github.atlas2832.altarmorslots.compat.justdirethings.mixins",
+  "plugin": "io.github.atlas2832.altarmorslots.compat.justdirethings.mixins.JustDireThingsCompatMixinPlugin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "InventoryArmorViewMixin",
+    "SlotMayPickupMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

@@ -1,0 +1,24 @@
+[versions]
+forge1201 = "47.1.3"
+forge1201LoaderRange = "[47,)"
+forge1201Range = "[47.1.3,)"
+minecraft1201 = "1.20.1"
+minecraft1201Range = "[1.20.1,1.21)"
+minecraft1211 = "1.21.1"
+minecraft1211Range = "[1.21.1]"
+moddev = "2.0.148"
+moddev-legacy = "2.0.91"
+neo1211 = "21.1.252"
+neo1211LoaderRange = "[1,)"
+parchment1201 = "2023.09.03"
+parchment1211 = "2024.11.17"
+curios1201 = "5.14.1+1.20.1"
+curios1201Range = "[5.12.0,6.0.0)"
+curios1211 = "9.5.1+1.21.1"
+curios1211Range = "[9.3.0,10.0.0)"
+# Mixin annotation processor used to emit the 1.20.1 refmap (Forge 47 ships Mixin 0.8.5).
+mixin = "0.8.5"
+
+[plugins]
+moddev = { id = "net.neoforged.moddev", version.ref = "moddev" }
+moddev-legacy = { id = "net.neoforged.moddev.legacyforge", version.ref = "moddev-legacy" }

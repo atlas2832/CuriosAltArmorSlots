@@ -1,0 +1,11 @@
+{
+  "size": 1,
+  "operation": "SET",
+  "order": 13,
+  "icon": "minecraft:item/empty_armor_slot_boots",
+  "validators": [
+    "curios_alt_armor:armor_feet"
+  ],
+  "add_cosmetic": false,
+  "render_toggle": false
+}

@@ -1,0 +1,15 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "io.github.atlas2832.altarmorslots.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "CurioStacksHandlerMixin",
+    "ItemStackMixin",
+    "PlayerMixin",
+    "SlotTypeMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

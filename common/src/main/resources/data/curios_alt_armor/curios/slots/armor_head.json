@@ -1,0 +1,11 @@
+{
+  "size": 1,
+  "operation": "SET",
+  "order": 10,
+  "icon": "minecraft:item/empty_armor_slot_helmet",
+  "validators": [
+    "curios_alt_armor:armor_head"
+  ],
+  "add_cosmetic": false,
+  "render_toggle": false
+}

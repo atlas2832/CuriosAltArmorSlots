@@ -1,0 +1,11 @@
+{
+  "size": 1,
+  "operation": "SET",
+  "order": 12,
+  "icon": "minecraft:item/empty_armor_slot_leggings",
+  "validators": [
+    "curios_alt_armor:armor_legs"
+  ],
+  "add_cosmetic": false,
+  "render_toggle": false
+}

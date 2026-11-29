@@ -1,0 +1,15 @@
+{
+  "required": false,
+  "minVersion": "0.8",
+  "package": "io.github.atlas2832.altarmorslots.compat.advancedae.mixins",
+  "plugin": "io.github.atlas2832.altarmorslots.compat.advancedae.mixins.AdvancedAECompatMixinPlugin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "InventoryArmorViewMixin",
+    "MenuTypeBuilderMixin",
+    "ArmorHotkeyActionMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "pack": {
+    "description": "Curios: Alternative Armor Slots resources",
+    "pack_format": 34,
+    "supported_formats": [
+      34,
+      48
+    ]
+  }
+}

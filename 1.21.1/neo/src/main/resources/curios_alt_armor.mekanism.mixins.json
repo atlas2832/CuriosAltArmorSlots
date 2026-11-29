@@ -1,0 +1,14 @@
+{
+  "required": false,
+  "minVersion": "0.8",
+  "package": "io.github.atlas2832.altarmorslots.compat.mekanism.mixins",
+  "plugin": "io.github.atlas2832.altarmorslots.compat.mekanism.mixins.MekanismCompatMixinPlugin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "InventoryArmorViewMixin",
+    "ModuleTweakerContainerMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
